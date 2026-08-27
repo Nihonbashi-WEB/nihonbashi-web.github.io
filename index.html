@@ -3,11 +3,242 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Hello World</title>
+  <title>日本橋ウェブサポート｜Web制作・改修</title>
+  <meta name="description" content="日本橋ウェブサポート。ランディングページ・小規模サイトの制作と、既存サイトの改修・スマホ対応・表示速度改善を承ります。設計からコーディング、フォーム実装、公開まで対応。">
+  <meta property="og:title" content="日本橋ウェブサポート">
+  <meta property="og:description" content="ランディングページ・小規模サイトの制作と、既存サイトの改修。">
+  <meta property="og:type" content="website">
+  <link rel="stylesheet" href="css/style.css">
 </head>
-<body>
-  <h1>Hello World</h1>
-  <p>日本橋ウェブサポート — はじめて公開したページです。</p>
-  <p>ローカルで編集して git push する練習をしています。</p>
+
+<body id="top">
+  <header class="site-header">
+    <a class="logo" href="#top">
+      <span class="logo-mark" aria-hidden="true"></span>
+      日本橋ウェブサポート
+    </a>
+    <nav class="global-nav" aria-label="サイト内ナビゲーション">
+      <ul>
+        <li><a href="#services">サービス</a></li>
+        <li><a href="#work">実績</a></li>
+        <li><a href="#pricing">料金</a></li>
+        <li><a href="#process">進め方</a></li>
+        <li><a href="#contact" class="nav-cta">お問い合わせ</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- ヒーロー -->
+    <section class="hero">
+      <div class="wrap">
+        <p class="eyebrow">Web Development</p>
+        <h1>作る・直す・速くする。<br>小規模サイトの実務を、ひととおり。</h1>
+        <p class="hero-lead">
+          ランディングページや数ページ規模のサイト制作、既存サイトの改修・スマホ対応・表示速度の改善を承ります。
+          設計からコーディング、フォーム実装、公開まで対応します。
+        </p>
+        <div class="hero-actions">
+          <a class="btn" href="#contact">お問い合わせ</a>
+          <a class="btn btn--ghost" href="#work">実績を見る</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- サービス -->
+    <section id="services" class="block">
+      <div class="wrap">
+        <p class="eyebrow">Services</p>
+        <h2>できること</h2>
+        <ul class="grid">
+          <li class="card">
+            <h3>ランディングページ制作</h3>
+            <p>1枚もので訴求する縦長ページ。構成のご相談、コーディング、問い合わせフォーム設置まで。</p>
+          </li>
+          <li class="card">
+            <h3>小規模サイト制作</h3>
+            <p>数ページ規模のサイト。会社・店舗の紹介、メニュー、アクセス、問い合わせなど。</p>
+          </li>
+          <li class="card">
+            <h3>既存サイトの改修</h3>
+            <p>文言・レイアウトの修正、ページ追加、リンク切れ対応。部分的なご依頼もお受けします。</p>
+          </li>
+          <li class="card">
+            <h3>スマホ対応・表示速度改善</h3>
+            <p>PC向けのみのサイトをレスポンシブ化。画像最適化などで表示速度を底上げします。</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- 実績 -->
+    <section id="work" class="block block--surface">
+      <div class="wrap">
+        <p class="eyebrow">Work</p>
+        <h2>制作実績</h2>
+        <p class="lead">現在は自主制作のサンプルを掲載しています。</p>
+
+        <article class="work">
+          <a class="work-thumb" href="https://nihonbashi-web.github.io/cafe-site/" target="_blank" rel="noopener">
+            <img src="images/work-cafe.webp" alt="架空カフェ「こもれびベーカリー」サイトのイメージ" width="1200" height="675" loading="lazy">
+          </a>
+          <div class="work-body">
+            <h3>カフェ&ベーカリー サイト（自主制作サンプル）</h3>
+            <p>架空の店舗を想定し、トップ・メニュー・店舗情報・お問い合わせの4ページを設計・制作。</p>
+            <ul class="tags">
+              <li>HTML / CSS / JS</li>
+              <li>レスポンシブ</li>
+              <li>Google Maps 埋め込み</li>
+              <li>フォーム（Web3Forms）</li>
+              <li>GitHub Pages 公開</li>
+            </ul>
+            <p class="metrics-caption">Lighthouse スコア</p>
+            <ul class="stats">
+              <li><span class="stat-num">92</span><span class="stat-label">Performance</span></li>
+              <li><span class="stat-num">93</span><span class="stat-label">Accessibility</span></li>
+              <li><span class="stat-num">100</span><span class="stat-label">Best&nbsp;Practices</span></li>
+              <li><span class="stat-num">100</span><span class="stat-label">SEO</span></li>
+            </ul>
+            <p class="work-link"><a href="https://nihonbashi-web.github.io/cafe-site/" target="_blank" rel="noopener">サイトを開く（別タブ）→</a></p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- 料金 -->
+    <section id="pricing" class="block">
+      <div class="wrap">
+        <p class="eyebrow">Pricing</p>
+        <h2>料金の目安</h2>
+        <!-- ▼ 金額はあとから調整できます。相場やご自身の作業時間に合わせて書き換えてください。 -->
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr><th>内容</th><th>目安価格</th><th>備考</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>ランディングページ制作（1枚）</td><td class="num">¥20,000〜</td><td>構成・コーディング・フォーム設置</td></tr>
+              <tr><td>小規模サイト制作（〜5ページ）</td><td class="num">¥60,000〜</td><td>ページ数・機能により変動</td></tr>
+              <tr><td>既存サイトの修正・改修</td><td class="num">¥3,000〜</td><td>作業内容ごとにお見積り</td></tr>
+              <tr><td>スマホ対応（レスポンシブ化）</td><td class="num">¥12,000〜</td><td>ページ数により変動</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <ul class="notes">
+          <li>金額は税別です。内容をお伺いした上で、事前にお見積りをお出しします。</li>
+          <li>サーバー・ドメイン等の実費は別途です。無料ホスティングでの公開にも対応します。</li>
+          <li>修正は納品前2回まで無料、以降は別途お見積りとさせていただきます。</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- 進め方 -->
+    <section id="process" class="block block--surface">
+      <div class="wrap">
+        <p class="eyebrow">Process</p>
+        <h2>制作の進め方</h2>
+        <ol class="steps">
+          <li>
+            <span class="step-title">お問い合わせ・ヒアリング</span>
+            目的、参考サイト、ページ数、素材の有無、希望納期をお伺いします。
+          </li>
+          <li>
+            <span class="step-title">お見積り・スケジュール提示</span>
+            作業内容を分解し、金額と納期の目安をお伝えします。
+          </li>
+          <li>
+            <span class="step-title">試作の提示</span>
+            早めに試作ページのURLをお見せして、方向性をすり合わせます。
+          </li>
+          <li>
+            <span class="step-title">修正（2回まで）</span>
+            ご確認いただき、内容を反映します。
+          </li>
+          <li>
+            <span class="step-title">納品・公開</span>
+            データ納品、またはサーバーへの公開まで対応します。
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- プロフィール -->
+    <section id="about" class="block">
+      <div class="wrap">
+        <p class="eyebrow">About</p>
+        <h2>プロフィール</h2>
+        <p class="about-text">
+          個人でWeb制作を承っています。駆け出しですが、HTML / CSS でのコーディング、レスポンシブ対応、
+          表示速度の改善、問い合わせフォームの設置、Git / GitHub でのバージョン管理と公開まで、
+          小規模サイトに必要なひととおりに対応します。
+        </p>
+        <dl class="detail-list">
+          <dt>使用ツール</dt>
+          <dd>HTML / CSS / JavaScript、Git / GitHub、GitHub Pages・Netlify、Web3Forms・Formspree、Lighthouse による品質確認</dd>
+          <dt>稼働</dt>
+          <dd>平日夜・週末が中心。ご連絡には12時間以内の返信を目安にしています。</dd>
+          <dt>スタンス</dt>
+          <dd>小さな案件も歓迎。専門用語をできるだけ避け、丁寧なやりとりを心がけます。</dd>
+        </dl>
+      </div>
+    </section>
+
+    <!-- お問い合わせ -->
+    <section id="contact" class="block block--surface">
+      <div class="wrap">
+        <p class="eyebrow">Contact</p>
+        <h2>お問い合わせ</h2>
+        <p class="lead">できるだけ12時間以内にご返信します。まずは概要だけでもお気軽にどうぞ。</p>
+        <form class="contact-form" action="https://api.web3forms.com/submit" method="POST">
+          <input type="hidden" name="access_key" value="a79d45cb-256c-49e9-85e7-f79032dc2101">
+          <input type="hidden" name="subject" value="【日本橋ウェブサポート】お問い合わせ">
+          <input type="checkbox" name="botcheck" class="is-hidden" tabindex="-1" autocomplete="off">
+
+          <div class="form-row">
+            <label for="name">お名前 <span class="req">必須</span></label>
+            <input type="text" id="name" name="name" required autocomplete="name">
+          </div>
+          <div class="form-row">
+            <label for="email">メールアドレス <span class="req">必須</span></label>
+            <input type="email" id="email" name="email" required autocomplete="email" placeholder="example@example.com">
+          </div>
+          <div class="form-row">
+            <label for="type">ご相談内容</label>
+            <select id="type" name="type">
+              <option value="ランディングページ制作">ランディングページ制作</option>
+              <option value="小規模サイト制作">小規模サイト制作</option>
+              <option value="既存サイトの改修">既存サイトの改修</option>
+              <option value="スマホ対応・表示速度改善">スマホ対応・表示速度改善</option>
+              <option value="その他・未定">その他・未定</option>
+            </select>
+          </div>
+          <div class="form-row">
+            <label for="budget">ご予算感（任意）</label>
+            <input type="text" id="budget" name="budget" placeholder="例：3万円くらい／未定">
+          </div>
+          <div class="form-row">
+            <label for="message">内容 <span class="req">必須</span></label>
+            <textarea id="message" name="message" rows="6" required placeholder="サイトの目的、参考サイト、希望納期など、わかる範囲で結構です。"></textarea>
+          </div>
+          <div class="form-check">
+            <input type="checkbox" id="agree" name="agree" required>
+            <label for="agree">入力内容を問い合わせ対応の目的で利用することに同意します <span class="req">必須</span></label>
+          </div>
+          <button type="submit" class="btn">送信する</button>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <span class="logo-mark" aria-hidden="true"></span>
+      <p class="footer-name">日本橋ウェブサポート</p>
+      <p class="footer-small">お問い合わせはフォームよりお願いします。</p>
+      <p class="footer-small">&copy; 2026 日本橋ウェブサポート</p>
+    </div>
+  </footer>
 </body>
 </html>
