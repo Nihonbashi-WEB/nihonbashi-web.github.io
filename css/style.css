@@ -282,6 +282,8 @@ h1, h2, h3 {
 
 .work-thumb:hover img { transform: scale(1.03); }
 
+.work + .work { margin-top: 22px; }
+
 .work-body h3 { margin: 0 0 10px; font-size: 1.15rem; }
 .work-body > p { margin: 0 0 16px; color: var(--muted); }
 
