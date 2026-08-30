@@ -8,7 +8,14 @@
   <meta property="og:title" content="日本橋ウェブサポート">
   <meta property="og:description" content="ランディングページ・小規模サイトの制作と、既存サイトの改修。">
   <meta property="og:type" content="website">
+  <meta name="theme-color" content="#0b0e14" media="(prefers-color-scheme: dark)">
+  <meta name="theme-color" content="#f5f7fb" media="(prefers-color-scheme: light)">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%232dd4d4'/%3E%3Cstop offset='1' stop-color='%236c8cff'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect x='3' y='3' width='26' height='26' rx='7' fill='url(%23g)'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700&family=Martian+Mono:wght@500;600&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap">
   <link rel="stylesheet" href="css/style.css">
+  <noscript><style>.reveal{opacity:1!important;transform:none!important}</style></noscript>
 </head>
 
 <body id="top">
@@ -17,15 +24,20 @@
       <span class="logo-mark" aria-hidden="true"></span>
       日本橋ウェブサポート
     </a>
-    <nav class="global-nav" aria-label="サイト内ナビゲーション">
-      <ul>
-        <li><a href="#services">サービス</a></li>
-        <li><a href="#work">実績</a></li>
-        <li><a href="#pricing">料金</a></li>
-        <li><a href="#process">進め方</a></li>
-        <li><a href="#contact" class="nav-cta">お問い合わせ</a></li>
-      </ul>
-    </nav>
+    <div class="header-right">
+      <nav class="global-nav" aria-label="サイト内ナビゲーション">
+        <ul>
+          <li><a href="#services">サービス</a></li>
+          <li><a href="#work">実績</a></li>
+          <li><a href="#pricing">料金</a></li>
+          <li><a href="#process">進め方</a></li>
+          <li><a href="#contact" class="nav-cta">お問い合わせ</a></li>
+        </ul>
+      </nav>
+      <button type="button" class="theme-toggle" id="themeToggle" aria-label="配色を切り替え">
+        <span class="dot" aria-hidden="true"></span><span id="themeToggleLabel">light</span>
+      </button>
+    </div>
   </header>
 
   <main>
@@ -33,18 +45,37 @@
     <!-- ヒーロー -->
     <section class="hero">
       <div class="wrap">
-        <p class="eyebrow">Web Development</p>
-        <h1>作る・直す・速くする。<br>小規模サイトの実務を、ひととおり。</h1>
-        <p class="hero-lead">
-          ランディングページや数ページ規模のサイト制作、既存サイトの改修・スマホ対応・表示速度の改善を承ります。
-          設計からコーディング、フォーム実装、公開まで対応します。
-        </p>
-        <div class="hero-actions">
-          <a class="btn" href="#contact">お問い合わせ</a>
-          <a class="btn btn--ghost" href="#work">実績を見る</a>
+        <div class="hero-copy">
+          <p class="eyebrow">~/nihonbashi-web %</p>
+          <h1>作る・直す・速くする。<br>小規模サイトの実務を、ひととおり。</h1>
+          <p class="hero-subcopy">build. fix. ship faster.</p>
+          <p class="hero-lead">
+            ランディングページや数ページ規模のサイト制作、既存サイトの改修・スマホ対応・表示速度の改善を承ります。
+            設計からコーディング、フォーム実装、公開まで対応します。
+          </p>
+          <div class="hero-actions">
+            <a class="btn" href="#contact">お問い合わせ</a>
+            <a class="btn btn--ghost" href="#work">実績を見る</a>
+          </div>
+        </div>
+        <div class="hero-terminal reveal" aria-hidden="true">
+          <div class="term-bar">
+            <span class="term-dot"></span><span class="term-dot"></span><span class="term-dot"></span>
+            <span class="term-name">intro.sh</span>
+          </div>
+          <pre class="term-body"><span class="term-muted">$</span> whoami
+日本橋ウェブサポート
+
+<span class="term-muted">$</span> ls services/
+lp/  site/  fix/  perf/
+
+<span class="term-muted">$</span> cat reply-time.txt
+<span class="term-accent">12時間以内</span>に返信します<span class="term-cursor" aria-hidden="true"></span></pre>
         </div>
       </div>
     </section>
+
+    <div class="hero-divider" aria-hidden="true"></div>
 
     <!-- サービス -->
     <section id="services" class="block">
@@ -52,19 +83,23 @@
         <p class="eyebrow">Services</p>
         <h2>できること</h2>
         <ul class="grid">
-          <li class="card">
+          <li class="card reveal">
+            <div class="card-head"><span class="card-num">01</span><span class="card-tag">&lt;lp&gt;</span></div>
             <h3>ランディングページ制作</h3>
             <p>1枚もので訴求する縦長ページ。構成のご相談、コーディング、問い合わせフォーム設置まで。</p>
           </li>
-          <li class="card">
+          <li class="card reveal">
+            <div class="card-head"><span class="card-num">02</span><span class="card-tag">&lt;site&gt;</span></div>
             <h3>小規模サイト制作</h3>
             <p>数ページ規模のサイト。会社・店舗の紹介、メニュー、アクセス、問い合わせなど。</p>
           </li>
-          <li class="card">
+          <li class="card reveal">
+            <div class="card-head"><span class="card-num">03</span><span class="card-tag">&lt;fix&gt;</span></div>
             <h3>既存サイトの改修</h3>
             <p>文言・レイアウトの修正、ページ追加、リンク切れ対応。部分的なご依頼もお受けします。</p>
           </li>
-          <li class="card">
+          <li class="card reveal">
+            <div class="card-head"><span class="card-num">04</span><span class="card-tag">&lt;perf&gt;</span></div>
             <h3>スマホ対応・表示速度改善</h3>
             <p>PC向けのみのサイトをレスポンシブ化。画像最適化などで表示速度を底上げします。</p>
           </li>
@@ -79,7 +114,7 @@
         <h2>制作実績</h2>
         <p class="lead">現在は自主制作のサンプルを掲載しています。</p>
 
-        <article class="work">
+        <article class="work reveal">
           <a class="work-thumb" href="https://nihonbashi-web.github.io/cafe-site/" target="_blank" rel="noopener">
             <img src="images/work-cafe.webp" alt="架空カフェ「こもれびベーカリー」サイトのイメージ" width="1200" height="675" loading="lazy">
           </a>
@@ -95,16 +130,16 @@
             </ul>
             <p class="metrics-caption">Lighthouse スコア</p>
             <ul class="stats">
-              <li><span class="stat-num">92</span><span class="stat-label">Performance</span></li>
-              <li><span class="stat-num">93</span><span class="stat-label">Accessibility</span></li>
-              <li><span class="stat-num">100</span><span class="stat-label">Best&nbsp;Practices</span></li>
-              <li><span class="stat-num">100</span><span class="stat-label">SEO</span></li>
+              <li><span class="stat-num" data-to="92">0</span><span class="stat-label">Performance</span></li>
+              <li><span class="stat-num" data-to="93">0</span><span class="stat-label">Accessibility</span></li>
+              <li><span class="stat-num" data-to="100">0</span><span class="stat-label">Best&nbsp;Practices</span></li>
+              <li><span class="stat-num" data-to="100">0</span><span class="stat-label">SEO</span></li>
             </ul>
-            <p class="work-link"><a href="https://nihonbashi-web.github.io/cafe-site/" target="_blank" rel="noopener">サイトを開く（別タブ）→</a></p>
+            <p class="work-link"><a href="https://nihonbashi-web.github.io/cafe-site/" target="_blank" rel="noopener">サイトを開く（別タブ）<span class="arrow">→</span></a></p>
           </div>
         </article>
 
-        <article class="work">
+        <article class="work reveal">
           <a class="work-thumb" href="https://nihonbashi-web.github.io/gym-lp/" target="_blank" rel="noopener">
             <img src="images/work-gym.webp" alt="架空のパーソナルジム「REBOOT」ランディングページのイメージ" width="1400" height="900" loading="lazy">
           </a>
@@ -118,7 +153,7 @@
               <li>スマホ追従CTA</li>
               <li>予約フォーム（Web3Forms）</li>
             </ul>
-            <p class="work-link"><a href="https://nihonbashi-web.github.io/gym-lp/" target="_blank" rel="noopener">サイトを開く（別タブ）→</a></p>
+            <p class="work-link"><a href="https://nihonbashi-web.github.io/gym-lp/" target="_blank" rel="noopener">サイトを開く（別タブ）<span class="arrow">→</span></a></p>
           </div>
         </article>
       </div>
@@ -130,7 +165,7 @@
         <p class="eyebrow">Pricing</p>
         <h2>料金の目安</h2>
         <!-- ▼ 金額はあとから調整できます。相場やご自身の作業時間に合わせて書き換えてください。 -->
-        <div class="table-wrap">
+        <div class="table-wrap reveal">
           <table>
             <thead>
               <tr><th>内容</th><th>目安価格</th><th>備考</th></tr>
@@ -157,23 +192,23 @@
         <p class="eyebrow">Process</p>
         <h2>制作の進め方</h2>
         <ol class="steps">
-          <li>
+          <li class="reveal">
             <span class="step-title">お問い合わせ・ヒアリング</span>
             目的、参考サイト、ページ数、素材の有無、希望納期をお伺いします。
           </li>
-          <li>
+          <li class="reveal">
             <span class="step-title">お見積り・スケジュール提示</span>
             作業内容を分解し、金額と納期の目安をお伝えします。
           </li>
-          <li>
+          <li class="reveal">
             <span class="step-title">試作の提示</span>
             早めに試作ページのURLをお見せして、方向性をすり合わせます。
           </li>
-          <li>
+          <li class="reveal">
             <span class="step-title">修正（2回まで）</span>
             ご確認いただき、内容を反映します。
           </li>
-          <li>
+          <li class="reveal">
             <span class="step-title">納品・公開</span>
             データ納品、またはサーバーへの公開まで対応します。
           </li>
@@ -193,7 +228,11 @@
         </p>
         <dl class="detail-list">
           <dt>使用ツール</dt>
-          <dd>HTML / CSS / JavaScript、Git / GitHub、GitHub Pages・Netlify、Web3Forms・Formspree、Lighthouse による品質確認</dd>
+          <dd>
+            <ul class="stack-pills">
+              <li>HTML</li><li>CSS</li><li>JavaScript</li><li>Git / GitHub</li><li>GitHub Pages</li><li>Netlify</li><li>Web3Forms</li><li>Lighthouse</li>
+            </ul>
+          </dd>
           <dt>稼働</dt>
           <dd>平日夜・週末が中心。ご連絡には12時間以内の返信を目安にしています。</dd>
           <dt>スタンス</dt>
@@ -244,6 +283,8 @@
             <label for="agree">入力内容を問い合わせ対応の目的で利用することに同意します <span class="req">必須</span></label>
           </div>
           <button type="submit" class="btn">送信する</button>
+          <p class="form-success" role="status">送信しました。ご連絡ありがとうございます。折り返しご連絡します。</p>
+          <p class="form-error" role="alert">送信に失敗しました。お手数ですが、時間をおいて再度お試しいただくか、直接メールにてご連絡ください。</p>
         </form>
       </div>
     </section>
@@ -258,5 +299,7 @@
       <p class="footer-small">&copy; 2026 日本橋ウェブサポート</p>
     </div>
   </footer>
+
+  <script src="js/main.js"></script>
 </body>
 </html>
