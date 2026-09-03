@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://nihonbashi-web.github.io/nijiiro-eikaiwa/sitemap.xml
