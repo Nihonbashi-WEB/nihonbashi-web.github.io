@@ -210,7 +210,7 @@ h3{font-size:1.15rem}
 /* 13. CTAバンド ------------------------------- */
 .cta-band{background:var(--teal-dark);color:#fff;text-align:center}
 .cta-band h2{color:#fff}
-.cta-band p{color:#e5f2f0;margin:.8rem auto 1.6rem;max-width:40ch}
+.cta-band p{color:#e5f2f0;margin:.8rem auto 1.6rem;max-width:40ch;word-break:keep-all}
 .cta-band .btn-white{min-width:min(100%,320px)}
 
 /* 14. フッター ------------------------------- */
@@ -247,6 +247,7 @@ h3{font-size:1.15rem}
 
 /* 汎用 -------------------------------------------- */
 .stack-lg>*+*{margin-top:1.4rem}
+.nowrap{white-space:nowrap}
 .mt-2{margin-top:2rem}
 
 @media (prefers-reduced-motion:reduce){
